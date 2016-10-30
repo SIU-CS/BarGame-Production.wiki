@@ -5,14 +5,14 @@
 4. Our issues were defined clearly
 5. We kept each other updated on progress fairly well
 
-#** Things That Could Have Gone Better:**
+# Things That Could Have Gone Better:
 1. Splitting the workload
 2. Meeting in person more often
 3. Time management
 4. Github usage
 5. Code reviews
 
-# **Areas to Improve**
+# Areas to Improve
 1. Github usage
 2. Begin code reviews
 3. Time management
