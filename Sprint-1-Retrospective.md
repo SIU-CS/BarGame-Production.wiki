@@ -12,7 +12,7 @@
 4. Github usage
 5. Code reviews
 
-# Areas to Improve
+# Areas to Improve:
 1. Github usage
 2. Begin code reviews
 3. Time management
