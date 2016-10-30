@@ -1,4 +1,4 @@
-**# Things That Went Well:**
+# Things That Went Well:
 1. We accomplished most of our sprint 1 goals
 2. We know where we need to go from here
 3. Refactoring
