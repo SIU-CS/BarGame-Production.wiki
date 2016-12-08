@@ -1,1 +1,0 @@
-Information will be added upon Class completion.
