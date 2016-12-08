@@ -1,1 +1,1 @@
-This page will be updated upon Class completion.
+The Inventory class holds the battle items, key items, and equipment.  It has methods to add and remove items, print items, and use items.  The Shop class uses these methods to manipulate items and the method to print and use items are present in the user interface and battles.
